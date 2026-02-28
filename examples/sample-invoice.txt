@@ -1,0 +1,15 @@
+INVOICE
+Invoice Number: INV-2026-0007
+Date: 2026-02-25
+Vendor: Sakura Data Systems Ltd
+Bill To: Northern Retail Group
+
+Items:
+- Document Processing API Subscription (Monthly) ............ 8500.00
+- Premium Support Add-on .................................... 1200.00
+
+Total Amount: 9700.00
+Due Date: 2026-03-10
+
+Terms:
+This agreement includes automatic renewal unless canceled in writing 30 days before renewal date.
