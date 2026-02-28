@@ -1,6 +1,6 @@
 # AI Document Intelligence Platform
 
-Production-style ML web project for CV/portfolio:
+Production-style ML web project:
 - Web app for document upload, async job polling, and persisted document history
 - FastAPI ML service for OCR/classification/extraction endpoints
 - Worker service for async document processing
@@ -13,7 +13,7 @@ This platform demonstrates how to build a real-world AI document workflow with:
 - audit logging and analytics,
 - OCR-enabled file understanding.
 
-It is intended as a hiring-ready portfolio project that showcases end-to-end engineering skills.
+It is intended as a practical reference implementation for end-to-end document processing workflows.
 
 ## Tech Stack
 - Frontend: React + TypeScript + Vite
@@ -107,7 +107,7 @@ It is intended as a hiring-ready portfolio project that showcases end-to-end eng
 ## Architecture
 - Service/dataflow diagram and component responsibilities: `docs/architecture.md`
 
-## Roadmap (Hire-Me Version)
+## Roadmap
 1. Expand OCR coverage and layout extraction quality
 2. Add document classifiers + NER extraction (`LayoutLM`/`Donut`)
 3. Add PostgreSQL persistence and audit logs

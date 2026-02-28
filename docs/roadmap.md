@@ -35,12 +35,7 @@
 - Add basic drift detection and performance monitoring
 - Add queue retries, dead-letter handling, and idempotent processing
 
-## Week 8: Production Readiness + Portfolio Assets
+## Week 8: Production Readiness and Delivery
 - Add auth + RBAC + tenant-level isolation
 - Add CI/CD pipeline and cloud deployment
 - Publish architecture diagram, benchmark report, and demo video
-
-## CV Bullet Examples
-- Built a multi-service AI document intelligence platform with React, FastAPI, and TypeScript worker services using Docker orchestration.
-- Implemented OCR + document classification + field extraction pipeline with confidence scoring and risk detection for contracts and invoices.
-- Designed asynchronous processing architecture with API-worker separation, observability hooks, and production-ready deployment workflow.

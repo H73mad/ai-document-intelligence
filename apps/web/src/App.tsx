@@ -648,7 +648,7 @@ export default function App() {
         <h2>Purpose</h2>
         <p>
           This project demonstrates a production-style AI document workflow with authentication, async jobs, audit logging,
-          and analytics. It is designed to showcase full-stack, backend, and ML-integration skills for hiring portfolios.
+          and analytics. It focuses on practical document analysis and operations workflows.
         </p>
         <p className="hint">
           Quick demo: upload or paste sample content, click "Analyze Document" for direct analysis, or "Create Async Job"
